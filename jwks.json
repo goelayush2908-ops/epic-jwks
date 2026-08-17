@@ -4,8 +4,8 @@
       "kty": "RSA",
       "use": "sig",
       "alg": "RS384",
-      "kid": "98ec7c08-3c9c-4f87-a8bb-118f8707061c",
-      "n": "...",
+      "kid": "4bcec021-88ef-4ec3-8dc9-6d0e2788f3b0",
+      "n": "qOZS8T8jiKmrH-kPq-NE1Fl_nlSi7iYQVMo-xXVZnvVDIVSfyoLpNANV6W0s_WX2CR2KCIyfTzkvo2YxrPOAzJlFUSrChHVlxwH_vKFmfrqYuWJmU9uC4YlxIqPoVxCJzsGLL3p32PUelfLWAu0neuBer9aMKGx-M6fGnI_ErnuaN9meW1IqoiJ8sup-DgemdEhEpg1sK3LkZI7BMKsKWMI2mvyD07Fn2g6VwYoAVaOfYVm6ERCYPn30VFYQ9GaKD0x7bZKuM27sgggInEhZbUJy_LJ_5DYWNCfICcIrr_LmpGi-YMglFKiHcgeASFBs2cUBSIWm7aU1wswoW6FJIQ",
       "e": "AQAB"
     }
   ]
